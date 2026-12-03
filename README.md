@@ -17,6 +17,7 @@ I trained in a Full Stack Java Developer bootcamp, and before that I spent 7+ ye
 | [spring-microservices-eureka](https://github.com/msalman6040/spring-microservices-eureka) | Services that discover and call each other by name | Spring Boot, Spring Cloud Eureka |
 | [ticket-booking-rest-api](https://github.com/msalman6040/ticket-booking-rest-api) | REST API for booking and managing tickets | Spring Boot, Spring Data JPA, MySQL |
 | [servlet-login-app](https://github.com/msalman6040/servlet-login-app) | Login/registration with hashed passwords and SQL-injection-safe queries | Servlets, JSP, JDBC, MySQL |
+| [RPA-fraud-detection-project](https://github.com/msalman6040/RPA-fraud-detection-project) | SQL analysis that flags fraudulent transactions | SQL |
 | [AI-Interview-Coach](https://github.com/msalman6040/AI-Interview-Coach) | GPT-powered resume feedback and interview question generator | Python, OpenAI API, Streamlit |
 
 ### 🌎 Languages
