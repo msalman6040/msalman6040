@@ -13,6 +13,7 @@ I trained in a Full Stack Java Developer bootcamp, and before that I spent 7+ ye
 ### 📌 Featured projects
 | Project | What it is | Stack |
 |---|---|---|
+| [fullstack-banking-app](https://github.com/msalman6040/fullstack-banking-app) | Banking app: accounts, deposits, withdrawals and atomic transfers with a full ledger | Spring Boot, JPA, JavaScript, H2/MySQL |
 | [student-management-fullstack](https://github.com/msalman6040/student-management-fullstack) | Full-stack CRUD app with a layered REST API and Angular UI | Spring Boot, Hibernate, MySQL, Angular |
 | [spring-microservices-eureka](https://github.com/msalman6040/spring-microservices-eureka) | Services that discover and call each other by name | Spring Boot, Spring Cloud Eureka |
 | [ticket-booking-rest-api](https://github.com/msalman6040/ticket-booking-rest-api) | REST API for booking and managing tickets | Spring Boot, Spring Data JPA, MySQL |
