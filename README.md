@@ -1,31 +1,71 @@
 # Hi, I'm Muhammad "Sal" Salman 👋
 
-**Java Full-Stack Developer** in Brooklyn, NY, open to Java, backend and full-stack roles, especially in **fintech** and **healthcare tech**.
+**Java Full-Stack Developer — Brooklyn, NY · Open to work**
 
-I trained in a Full Stack Java Developer bootcamp. Before that I spent 7+ years running operations in regulated home care organizations: intake, scheduling, Medicaid and insurance coordination. I like turning business rules and messy processes into clean, tested, working software.
+I build secure backend and full-stack software for **fintech and healthcare** — the two fields I know from the inside.
+
+Before software, I spent **7+ years running operations in regulated home care**: intake, scheduling, Medicaid and insurance coordination, EVV and authorized-hours rules. Now I turn those same business rules and messy real-world processes into clean, tested, working code.
+
+> **Looking for:** Java / Backend / Full-Stack roles — especially fintech, payments, and healthcare tech
+
+---
+
+### What I do best
+
+- **Secure REST APIs** — Spring Boot, Spring Security, JWT, role-based access
+- **Money movement done right** — double-entry ledgers, idempotency, locking under concurrency, reconciliation
+- **Healthcare workflows** — scheduling, caregiver matching, GPS EVV clock-in/out, missed-visit alerts
+- **Tested, shippable code** — JUnit, MockMvc, GitHub Actions CI, Docker, OpenAPI/Swagger
 
 ### 🛠 Tech stack
+
 **Backend:** Java · Spring Boot · Spring Security (JWT) · Spring MVC · Spring Data JPA · Hibernate · JDBC · Servlets/JSP · Spring Cloud (Eureka)  
 **Frontend:** Angular · TypeScript · JavaScript · HTML · CSS · Bootstrap  
 **Data:** PostgreSQL · MySQL · H2 · SQL · Python  
 **Tools:** Git · GitHub Actions · Docker · Maven · JUnit · MockMvc · Postman · OpenAPI/Swagger
 
+---
+
 ### 📌 Featured projects
-| Project | What it is | Stack |
-|---|---|---|
-| [secure-payments-api](https://github.com/msalman6040/secure-payments-api) | Wallet and payments API with a double-entry ledger, idempotency keys, locking that holds up under concurrent transfers, JWT auth and reconciliation | Spring Boot, Spring Security, PostgreSQL, Docker, CI |
-| [homecare-scheduler](https://github.com/msalman6040/homecare-scheduler) | Home care scheduling and EVV: caregiver matching, GPS clock-in/out, missed-visit alerts, authorized-hours tracking | Spring Boot, JPA, JavaScript |
-| [fullstack-banking-app](https://github.com/msalman6040/fullstack-banking-app) | Banking app: accounts, deposits, withdrawals and atomic transfers with a full ledger | Spring Boot, JPA, JavaScript, H2/MySQL |
-| [smb-funding-marketplace](https://github.com/msalman6040/smb-funding-marketplace) | Small-business lending marketplace: one application, phone verification, lender-matching engine | Spring Boot, JPA, JavaScript |
-| [student-management-fullstack](https://github.com/msalman6040/student-management-fullstack) | Full-stack CRUD app with a layered REST API and Angular UI | Spring Boot, Hibernate, MySQL, Angular |
-| [spring-microservices-eureka](https://github.com/msalman6040/spring-microservices-eureka) | Services that discover and call each other by name | Spring Boot, Spring Cloud Eureka |
-| [ticket-booking-rest-api](https://github.com/msalman6040/ticket-booking-rest-api) | REST API for booking and managing tickets | Spring Boot, Spring Data JPA, MySQL |
-| [servlet-login-app](https://github.com/msalman6040/servlet-login-app) | Login/registration with hashed passwords and SQL-injection-safe queries | Servlets, JSP, JDBC, MySQL |
-| [RPA-fraud-detection-project](https://github.com/msalman6040/RPA-fraud-detection-project) | SQL analysis that flags fraudulent transactions | SQL |
-| [AI-Interview-Coach](https://github.com/msalman6040/AI-Interview-Coach) | GPT-powered resume feedback and interview question generator | Python, OpenAI API, Streamlit |
+
+#### Fintech & payments
+
+| Project | What it is |
+|---|---|
+| [**secure-payments-api**](https://github.com/msalman6040/secure-payments-api) | Wallet & payments API — double-entry ledger, idempotency keys, pessimistic locking for concurrent transfers, JWT auth, reconciliation. *Spring Boot, Spring Security, PostgreSQL, Docker, CI* |
+| [**fullstack-banking-app**](https://github.com/msalman6040/fullstack-banking-app) | Full-stack banking app — accounts, deposits, withdrawals and atomic transfers, money never stored as floating point, full transaction ledger. *Spring Boot, JPA, JavaScript* |
+| [**smb-funding-marketplace**](https://github.com/msalman6040/smb-funding-marketplace) | Small-business lending marketplace — one application, phone verification, lender-matching engine with estimated amount & APR. *Spring Boot, JPA, JavaScript* |
+| [**RPA-fraud-detection-project**](https://github.com/msalman6040/RPA-fraud-detection-project) | SQL analysis flagging fraudulent transactions by zip, IP, email and name patterns. *SQL, data analysis* |
+
+#### Healthcare
+
+| Project | What it is |
+|---|---|
+| [**fhir-patient-portal**](https://github.com/msalman6040/fhir-patient-portal) | Patient portal with a real **FHIR R4 API** (HAPI FHIR) — patients, practitioners, appointments and vitals, double-booking prevention, insurance authorized-visit checks. *Spring Boot, Spring Security, PostgreSQL, Docker, CI* |
+| [**homecare-scheduler**](https://github.com/msalman6040/homecare-scheduler) | Home care scheduling & EVV — caregiver matching, GPS clock-in/out, missed-visit alerts, authorized-hours tracking. Built from 7+ years doing this work by hand. *Spring Boot, JPA, JavaScript* |
+
+#### Full-stack & foundations
+
+| Project | What it is |
+|---|---|
+| [**student-management-fullstack**](https://github.com/msalman6040/student-management-fullstack) | Full-stack CRUD app — layered REST API + Angular UI. *Spring Boot, Hibernate, MySQL, Angular* |
+| [**spring-microservices-eureka**](https://github.com/msalman6040/spring-microservices-eureka) | Microservices that discover and call each other by name. *Spring Boot, Spring Cloud Eureka* |
+| [**AI-Interview-Coach**](https://github.com/msalman6040/AI-Interview-Coach) | GPT-powered app — analyzes a resume and generates tailored interview questions and feedback. *Python, Streamlit, OpenAI API* |
+
+<details>
+<summary>More projects</summary>
+
+- [**ticket-booking-rest-api**](https://github.com/msalman6040/ticket-booking-rest-api) — REST API for booking and managing tickets. *Spring Boot, Spring Data JPA, MySQL*
+- [**servlet-login-app**](https://github.com/msalman6040/servlet-login-app) — Login/registration with hashed passwords and SQL-injection-safe queries. *Servlets, JSP, JDBC, MySQL*
+
+</details>
+
+---
 
 ### 🌎 Languages
-English · Spanish · Urdu · Punjabi · Hindi · Arabic
+
+English · Spanish · Urdu · Punjabi · Hindi · Arabic — useful for serving diverse patients, clients and teams in NYC healthcare and fintech.
 
 ### 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/muhammad-sal-salman/) · muhammadsalsalman@gmail.com
+
+[LinkedIn](https://www.linkedin.com/in/muhammad-sal-salman/) · muhammadsalsalman@gmail.com · Brooklyn, NY
