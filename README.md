@@ -14,14 +14,17 @@ Before software, I spent **7+ years running operations in regulated home care**:
 
 - **Secure REST APIs** — Spring Boot, Spring Security, JWT, role-based access
 - **Money movement done right** — double-entry ledgers, idempotency, locking under concurrency, reconciliation
+- **High-performance Java** — a stock exchange matching engine that handles ~1.8M orders/second
+- **Event-driven systems** — Kafka, sagas with automatic compensation, transactional outbox, idempotent consumers
 - **Healthcare workflows** — scheduling, caregiver matching, GPS EVV clock-in/out, missed-visit alerts
-- **Tested, shippable code** — JUnit, MockMvc, GitHub Actions CI, Docker, OpenAPI/Swagger
+- **Modern frontends** — Angular 18 with signals, standalone components and strict TypeScript
+- **Tested, shippable code** — JUnit, MockMvc, embedded Kafka, GitHub Actions CI, Docker, OpenAPI/Swagger
 
 ### 🛠 Tech stack
 
-**Backend:** Java · Spring Boot · Spring Security (JWT) · Spring MVC · Spring Data JPA · Hibernate · JDBC · Servlets/JSP · Spring Cloud (Eureka)  
-**Frontend:** Angular · TypeScript · JavaScript · HTML · CSS · Bootstrap  
-**Data:** PostgreSQL · MySQL · H2 · SQL · Python  
+**Backend:** Java · Spring Boot · Spring Security (JWT) · Spring MVC · Spring Data JPA · Hibernate · Spring Kafka · Spring Cloud (Gateway, Eureka) · WebSocket · JDBC · Servlets/JSP  
+**Frontend:** Angular 18 (signals) · TypeScript · JavaScript · HTML · CSS · Bootstrap  
+**Data & messaging:** PostgreSQL · MySQL · H2 · SQL · Apache Kafka · Python  
 **Tools:** Git · GitHub Actions · Docker · Maven · JUnit · MockMvc · Postman · OpenAPI/Swagger
 
 ---
@@ -32,7 +35,10 @@ Before software, I spent **7+ years running operations in regulated home care**:
 
 | Project | What it is |
 |---|---|
+| [**stock-exchange-engine**](https://github.com/msalman6040/stock-exchange-engine) | Stock exchange matching engine — price-time priority order book at **~1.8M orders/s**, lock-free single-writer design, crash recovery by journal replay, live WebSocket market data and trading dashboard. *Java, Spring Boot, WebSocket, CI* |
 | [**secure-payments-api**](https://github.com/msalman6040/secure-payments-api) | Wallet & payments API — double-entry ledger, idempotency keys, pessimistic locking for concurrent transfers, JWT auth, reconciliation. *Spring Boot, Spring Security, PostgreSQL, Docker, CI* |
+| [**secure-payments-web**](https://github.com/msalman6040/secure-payments-web) | Angular front end for the payments API — JWT login, wallet dashboard, retry-safe idempotent payments, balance chart. *Angular 18, TypeScript, RxJS, CI* |
+| [**realtime-fraud-monitor**](https://github.com/msalman6040/realtime-fraud-monitor) | Real-time fraud monitoring — explainable rule-based scoring in milliseconds, Kafka streaming, analyst review queue, live WebSocket dashboard. *Spring Boot, Kafka, PostgreSQL, Docker, CI* |
 | [**fullstack-banking-app**](https://github.com/msalman6040/fullstack-banking-app) | Full-stack banking app — accounts, deposits, withdrawals and atomic transfers, money never stored as floating point, full transaction ledger. *Spring Boot, JPA, JavaScript* |
 | [**smb-funding-marketplace**](https://github.com/msalman6040/smb-funding-marketplace) | Small-business lending marketplace — one application, phone verification, lender-matching engine with estimated amount & APR. *Spring Boot, JPA, JavaScript* |
 | [**RPA-fraud-detection-project**](https://github.com/msalman6040/RPA-fraud-detection-project) | SQL analysis flagging fraudulent transactions by zip, IP, email and name patterns. *SQL, data analysis* |
@@ -44,12 +50,18 @@ Before software, I spent **7+ years running operations in regulated home care**:
 | [**fhir-patient-portal**](https://github.com/msalman6040/fhir-patient-portal) | Patient portal with a real **FHIR R4 API** (HAPI FHIR) — patients, practitioners, appointments and vitals, double-booking prevention, insurance authorized-visit checks. *Spring Boot, Spring Security, PostgreSQL, Docker, CI* |
 | [**homecare-scheduler**](https://github.com/msalman6040/homecare-scheduler) | Home care scheduling & EVV — caregiver matching, GPS clock-in/out, missed-visit alerts, authorized-hours tracking. Built from 7+ years doing this work by hand. *Spring Boot, JPA, JavaScript* |
 
+#### Distributed systems
+
+| Project | What it is |
+|---|---|
+| [**order-saga-microservices**](https://github.com/msalman6040/order-saga-microservices) | Order, payment and inventory microservices coordinated by a **Kafka saga** with automatic refunds — transactional outbox, idempotent consumers, dead-letter topics, API gateway. *Spring Boot, Kafka, Spring Cloud Gateway, PostgreSQL, Docker Compose, CI* |
+| [**spring-microservices-eureka**](https://github.com/msalman6040/spring-microservices-eureka) | Microservices that discover and call each other by name. *Spring Boot, Spring Cloud Eureka* |
+
 #### Full-stack & foundations
 
 | Project | What it is |
 |---|---|
 | [**student-management-fullstack**](https://github.com/msalman6040/student-management-fullstack) | Full-stack CRUD app — layered REST API + Angular UI. *Spring Boot, Hibernate, MySQL, Angular* |
-| [**spring-microservices-eureka**](https://github.com/msalman6040/spring-microservices-eureka) | Microservices that discover and call each other by name. *Spring Boot, Spring Cloud Eureka* |
 | [**AI-Interview-Coach**](https://github.com/msalman6040/AI-Interview-Coach) | GPT-powered app — analyzes a resume and generates tailored interview questions and feedback. *Python, Streamlit, OpenAI API* |
 
 <details>
