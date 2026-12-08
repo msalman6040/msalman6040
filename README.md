@@ -17,6 +17,7 @@ Before software, I spent **10 years running operations in regulated home care**:
 - **High-performance Java** — a stock exchange matching engine that handles ~1.8M orders/second
 - **Event-driven systems** — Kafka, sagas with automatic compensation, transactional outbox, idempotent consumers
 - **Data pipelines & analytics engineering** — dbt medallion models, SCD Type 2 history, incremental loads, Airflow orchestration, data-quality tests
+- **Healthcare revenue cycle** — X12 835 remittance parsing, CARC denial analysis, A/R aging, authorization and timely-filing controls
 - **Healthcare workflows** — scheduling, caregiver matching, GPS EVV clock-in/out, missed-visit alerts
 - **Modern frontends** — Angular 18 with signals, standalone components and strict TypeScript
 - **Tested, shippable code** — JUnit, MockMvc, embedded Kafka, GitHub Actions CI, Docker, OpenAPI/Swagger
@@ -48,6 +49,7 @@ Before software, I spent **10 years running operations in regulated home care**:
 
 | Project | What it is |
 |---|---|
+| [**medicaid-claims-analytics**](https://github.com/msalman6040/medicaid-claims-analytics) | Medicaid claims & billing analytics — parses **X12 835** remittances, matches payments and denials to billed lines, and reports denials by CARC root cause, A/R aging, authorization overruns, timely-filing risk and a ranked billing worklist; 835 balancing checks and dashboard. *Python, SQL, SQLite, pytest, GitHub Actions CI* |
 | [**homecare-analytics-lakehouse**](https://github.com/msalman6040/homecare-analytics-lakehouse) | Home care analytics lakehouse — bronze/silver/gold **dbt** models over EVV visit data: SCD Type 2 caregiver pay history, incremental loads, geofence and late-arrival checks, billable minutes, authorized-hours utilization, daily EVV coaching worklist. *Python, SQL, dbt, DuckDB, Airflow, GitHub Actions CI* |
 | [**fhir-patient-portal**](https://github.com/msalman6040/fhir-patient-portal) | Patient portal with a real **FHIR R4 API** (HAPI FHIR) — patients, practitioners, appointments and vitals, double-booking prevention, insurance authorized-visit checks. *Spring Boot, Spring Security, PostgreSQL, Docker, CI* |
 | [**homecare-scheduler**](https://github.com/msalman6040/homecare-scheduler) | Home care scheduling & EVV — caregiver matching, GPS clock-in/out, missed-visit alerts, authorized-hours tracking. Built from 10 years doing this work by hand. *Spring Boot, JPA, JavaScript* |
